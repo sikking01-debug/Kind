@@ -1,0 +1,197 @@
+{
+  "savedAt": "2026-08-17T07:34:06.088Z",
+  "sales": [
+    {
+      "id": "S1786177097679-211",
+      "dateISO": "2026-08-07T19:00:00.000Z",
+      "datetime": "2026-08-08T08:18:17.679Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "subtotal": 645,
+      "discountAmount": 0,
+      "grand": 645,
+      "profit": 96.75,
+      "cashReceived": 645,
+      "changeDue": 0,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true,
+      "items": [
+        {
+          "name": "Focin Ultra (3G) 1 Sachet",
+          "conversionUnit": "1",
+          "genericName": "Fosfomycin 3g",
+          "manufacturer": "Tabros Pharma",
+          "netCost": 548.25,
+          "retail": 645,
+          "quantity": 1,
+          "saleMode": "unit",
+          "unitPriceUsed": 645,
+          "unitCostUsed": 548.25,
+          "lineTotal": 645
+        }
+      ]
+    },
+    {
+      "id": "S1786177309891-729",
+      "dateISO": "2026-08-07T19:00:00.000Z",
+      "datetime": "2026-08-08T08:21:49.891Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "subtotal": 147.96,
+      "discountAmount": 0,
+      "grand": 147.96,
+      "profit": 22.190000000000012,
+      "cashReceived": 147.96,
+      "changeDue": 0,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true,
+      "items": [
+        {
+          "name": "Panadol (160Mg/5Ml) 120Ml Liquid",
+          "conversionUnit": "1",
+          "genericName": "Paracetamol 160mg/5ml",
+          "manufacturer": "HALEON",
+          "netCost": 125.77,
+          "retail": 147.96,
+          "quantity": 1,
+          "saleMode": "unit",
+          "unitPriceUsed": 147.96,
+          "unitCostUsed": 125.77,
+          "lineTotal": 147.96
+        }
+      ]
+    },
+    {
+      "id": "S1786522589202-766",
+      "dateISO": "2026-08-12",
+      "datetime": "2026-08-12T08:16:29.202Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "items": [
+        {
+          "name": "Panadol (500Mg) 200 Tablets",
+          "conversionUnit": "200",
+          "genericName": "Paracetamol 500mg",
+          "manufacturer": "HALEON",
+          "netCost": 3.0898,
+          "retail": 3.63505,
+          "quantity": 10,
+          "saleMode": "unit",
+          "unitPriceUsed": 3.63505,
+          "unitCostUsed": 3.0898,
+          "lineTotal": 36.350500000000004
+        }
+      ],
+      "subtotal": 36.350500000000004,
+      "discountAmount": 0,
+      "grand": 36.350500000000004,
+      "profit": 5.452500000000002,
+      "cashReceived": 36.35,
+      "changeDue": -0.0005000000000023874,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true
+    },
+    {
+      "id": "S1786522622241-923",
+      "dateISO": "2026-08-12",
+      "datetime": "2026-08-12T08:17:02.241Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "items": [
+        {
+          "name": "Gabica (100Mg) 14 Capsules",
+          "conversionUnit": 14,
+          "genericName": "Pregabalin 100mg",
+          "manufacturer": "Getz pharmaceutical",
+          "netCost": 41.28571429,
+          "retail": 48.57142857,
+          "quantity": 14,
+          "saleMode": "unit",
+          "unitPriceUsed": 48.57142857,
+          "unitCostUsed": 41.28571429,
+          "lineTotal": 679.99999998
+        }
+      ],
+      "subtotal": 679.99999998,
+      "discountAmount": 0,
+      "grand": 679.99999998,
+      "profit": 101.99999992000001,
+      "cashReceived": 680,
+      "changeDue": 2.0000015865662135e-8,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true
+    },
+    {
+      "id": "S1786523007591-654",
+      "dateISO": "2026-08-12",
+      "datetime": "2026-08-12T08:23:27.591Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "items": [
+        {
+          "name": "PAEDI CARE 500ML (ORANGE)",
+          "conversionUnit": 1,
+          "genericName": "Potassium Chloride, Sodium Chloride, Glucose, Sodium Citrate",
+          "manufacturer": "W. Woodward Pakistan (Pvt) Ltd.",
+          "netCost": 147.44,
+          "retail": 177,
+          "quantity": 1,
+          "saleMode": "unit",
+          "unitPriceUsed": 177,
+          "unitCostUsed": 147.44,
+          "lineTotal": 177
+        }
+      ],
+      "subtotal": 177,
+      "discountAmount": 0,
+      "grand": 177,
+      "profit": 29.560000000000002,
+      "cashReceived": 177,
+      "changeDue": 0,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true
+    },
+    {
+      "id": "S1786951994259-269",
+      "dateISO": "2026-08-17",
+      "datetime": "2026-08-17T07:33:14.259Z",
+      "patient": "Walk-in Customer",
+      "phone": "0310-5624250",
+      "paymentMode": "Cash",
+      "items": [
+        {
+          "name": "Panadol (500Mg) 200 Tablets",
+          "conversionUnit": 200,
+          "genericName": "Paracetamol 500mg",
+          "manufacturer": "HALEON",
+          "netCost": 3.0898,
+          "retail": 3.63505,
+          "quantity": 1,
+          "saleMode": "unit",
+          "unitPriceUsed": 3.63505,
+          "unitCostUsed": 3.0898,
+          "lineTotal": 3.63505
+        }
+      ],
+      "subtotal": 3.63505,
+      "discountAmount": 0,
+      "grand": 3.63505,
+      "profit": 0.5452500000000002,
+      "cashReceived": 3.64,
+      "changeDue": 0.00495000000000001,
+      "status": "completed",
+      "returnedAt": "",
+      "creditSettled": true
+    }
+  ]
+}
